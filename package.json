@@ -1,0 +1,16 @@
+{
+  "name": "continuum-pw-rift",
+  "version": "1.0.0",
+  "description": "CI/CD Error Analyzer - GitHub integrated web app that detects CI/CD errors and suggests fixes",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && node --watch index.js",
+    "dev:client": "cd client && npx vite",
+    "build": "cd client && npx vite build",
+    "start": "cd server && node index.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
